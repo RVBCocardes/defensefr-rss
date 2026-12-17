@@ -3,33 +3,34 @@ name: Mise à jour du flux RSS
 on:
   schedule:
     - cron: "17 * * * *"
-
   workflow_dispatch:
 
 permissions:
   contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: defensefr-rss
+  cancel-in-progress: false
 
 jobs:
   update-feed:
     runs-on: ubuntu-latest
-
+    timeout-minutes: 30
     steps:
       - name: Récupérer le dépôt
         uses: actions/checkout@v6
-
       - name: Installer Python
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
-
-      - name: Installer les dépendances
+      - name: Installer les dépendances et Chromium
         run: |
-          pip install requests beautifulsoup4
-
+          python -m pip install beautifulsoup4 playwright
+          python -m playwright install --with-deps chromium
       - name: Générer le flux RSS
-        run: |
-          python generate_feed.py
-
+        run: python -u generate_feed.py
       - name: Enregistrer le flux
         run: |
           git config user.name "github-actions[bot]"
@@ -37,3 +38,23 @@ jobs:
           git add feed.xml
           git diff --cached --quiet || git commit -m "Mise à jour du flux RSS"
           git push
+      - name: Configurer GitHub Pages
+        uses: actions/configure-pages@v6
+      - name: Préparer les fichiers à publier
+        run: |
+          mkdir -p "$RUNNER_TEMP/rss-site"
+          git archive HEAD | tar -x -C "$RUNNER_TEMP/rss-site"
+      - name: Préparer la publication du flux RSS
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: ${{ runner.temp }}/rss-site
+  deploy:
+    needs: update-feed
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Déployer sur GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
