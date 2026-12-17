@@ -1,14 +1,15 @@
 import re
 import time
+from pathlib import Path
+from types import SimpleNamespace
+from xml.etree import ElementTree
 from datetime import datetime, timezone
 from email.utils import format_datetime
 from html import unescape
 from urllib.parse import urljoin, urlparse
 
-import requests
+from playwright.sync_api import sync_playwright, Error as PlaywrightError
 from bs4 import BeautifulSoup
-from requests.adapters import HTTPAdapter
-from urllib3.util.retry import Retry
 from xml.sax.saxutils import escape
 
 
@@ -29,94 +30,52 @@ MAX_ARTICLES = 25
 # Nombre de liens d'articles à récupérer sur la page liste
 MAX_CANDIDATES = 40
 
-HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (X11; Linux x86_64) "
-        "AppleWebKit/537.36 "
-        "(KHTML, like Gecko) "
-        "Chrome/131.0 Safari/537.36"
-    ),
-    "Accept": (
-        "text/html,application/xhtml+xml,"
-        "application/xml;q=0.9,image/avif,image/webp,"
-        "*/*;q=0.8"
-    ),
-    "Accept-Language": "fr-FR,fr;q=0.9,en;q=0.8",
-}
+# On utilise un vrai navigateur, comme dans le test GitHub réussi.
+# Une seule session Chromium est conservée pendant toute l'exécution.
+MAX_LIST_PAGES = 3
 
 
-# ============================================================
-# SESSION HTTP
-# ============================================================
-
-def create_session():
-    session = requests.Session()
-
-    retry = Retry(
-        total=4,
-        connect=4,
-        read=4,
-        status=4,
-        backoff_factor=2,
-        status_forcelist=[429, 500, 502, 503, 504],
-        allowed_methods=["GET"],
-        respect_retry_after_header=True,
-    )
-
-    adapter = HTTPAdapter(
-        max_retries=retry,
-        pool_connections=5,
-        pool_maxsize=5,
-    )
-
-    session.mount("https://", adapter)
-    session.mount("http://", adapter)
-    session.headers.update(HEADERS)
-
-    return session
-
-
-def fetch(session, url, attempts=3):
-    """
-    Téléchargement robuste.
-
-    timeout:
-      - 15 secondes pour la connexion
-      - 45 secondes pour la lecture
-
-    Un échec sur un article ne fera pas échouer tout le flux.
-    """
-
+def fetch(page, url, attempts=3):
+    """Retourne le HTML rendu uniquement si la page attendue est accessible."""
+    expected = urlparse(url)
+    is_listing = expected.path.rstrip("/") == "/actualites"
+    selector = ('main a[href^="/actualites/"]' if is_listing
+                else 'main h1')
     for attempt in range(1, attempts + 1):
-
+        print(f"CHROMIUM {url} (tentative {attempt}/{attempts})", flush=True)
         try:
-            print(
-                f"GET {url} "
-                f"(tentative {attempt}/{attempts})"
-            )
-
-            response = session.get(
-                url,
-                timeout=(15, 45),
-                allow_redirects=True,
-            )
-
-            response.raise_for_status()
-
-            return response
-
-        except requests.exceptions.RequestException as exc:
-
-            print(f"  ERREUR : {exc}")
-
+            response = page.goto(url, wait_until="domcontentloaded", timeout=45000)
+            if response and response.status >= 400:
+                print(f"  HTTP {response.status} : page non accessible.")
+                # Ne pas insister si le serveur refuse ou limite l'accès.
+                if response.status in (401, 403, 429):
+                    raise RuntimeError(f"Accès refusé ou limité : HTTP {response.status}")
+                return None
+            page.locator(selector).first.wait_for(state="attached", timeout=20000)
+            final = urlparse(page.url)
+            if (final.hostname != expected.hostname or
+                    final.path.rstrip("/") != expected.path.rstrip("/") or
+                    (is_listing and final.query != expected.query)):
+                print(f"  URL finale inattendue : {page.url}")
+                return None
+            html = page.content()
+            soup = BeautifulSoup(html, "html.parser")
+            if not soup.select_one(selector):
+                print("  Contenu attendu absent.")
+                return None
+            print(f"  HTML reçu : {len(html.encode('utf-8'))} octets", flush=True)
+            return SimpleNamespace(text=html)
+        except PlaywrightError as exc:
+            print(f"  Navigation incomplète : {exc}", flush=True)
+            # Une page intermédiaire persistante peut signaler un refus d'accès.
+            # On s'arrête plutôt que d'essayer de contourner cette restriction.
+            try:
+                if "this website requires js enabled and cookies" in page.locator("body").inner_text(timeout=3000).lower():
+                    raise RuntimeError("Page intermédiaire persistante : accès non confirmé. Flux conservé.")
+            except PlaywrightError:
+                pass
             if attempt < attempts:
-                delay = attempt * 3
-                print(
-                    f"  Nouvelle tentative dans "
-                    f"{delay} secondes..."
-                )
-                time.sleep(delay)
-
+                time.sleep(attempt * 3)
     return None
 
 
@@ -384,7 +343,7 @@ def get_image(soup):
         return absolute_url(image)
 
     # Fallback : première image avec src
-    for img in soup.find_all(
+    for img in (soup.find("main") or soup).find_all(
         "img",
         src=True,
     ):
@@ -417,7 +376,7 @@ def extract_date(soup):
             return parsed
 
     # 2. Balise <time>
-    for time_tag in soup.find_all("time"):
+    for time_tag in (soup.find("main") or soup).find_all("time"):
 
         value = (
             time_tag.get("datetime")
@@ -437,7 +396,7 @@ def extract_date(soup):
 
     # 3. Recherche dans le texte
     text = clean_text(
-        soup.get_text(
+        (soup.find("main") or soup).get_text(
             " ",
             strip=True,
         )
@@ -458,7 +417,7 @@ def extract_title(soup, fallback):
         return title
 
     # H1
-    h1 = soup.find("h1")
+    h1 = (soup.find("main") or soup).find("h1")
 
     if h1:
         title = clean_text(
@@ -494,7 +453,7 @@ def extract_description(soup, title):
     # significatif après le H1.
     # --------------------------------------------------------
 
-    h1 = soup.find("h1")
+    h1 = (soup.find("main") or soup).find("h1")
 
     if h1:
 
@@ -627,7 +586,7 @@ def extract_article(
 
 def xml_escape(value):
     return escape(
-        str(value or "")
+        str(value or ""), {'"': "&quot;", "'": "&apos;"}
     )
 
 
@@ -696,7 +655,7 @@ def build_rss(articles):
 
         description = build_description(
             article
-        )
+        ).replace("]]>", "]]]]><![CDATA[>")
 
         enclosure = ""
 
@@ -763,7 +722,7 @@ def build_rss(articles):
 # PROGRAMME PRINCIPAL
 # ============================================================
 
-def main():
+def generate(session):
 
     print()
     print("=" * 60)
@@ -771,32 +730,32 @@ def main():
     print("=" * 60)
     print()
 
-    session = create_session()
 
     # --------------------------------------------------------
     # 1. Page des actualités
     # --------------------------------------------------------
 
-    response = fetch(
-        session,
-        SOURCE_URL,
-        attempts=3,
-    )
-
-    if response is None:
-
-        raise RuntimeError(
-            "Impossible de récupérer la page "
-            "des actualités après plusieurs tentatives."
-        )
-
-    # --------------------------------------------------------
-    # 2. Recherche des vrais liens /actualites/slug
-    # --------------------------------------------------------
-
-    candidates = extract_article_links(
-        response.text
-    )
+    candidates = []
+    seen = set()
+    for page_number in range(MAX_LIST_PAGES):
+        url = SOURCE_URL if page_number == 0 else f"{SOURCE_URL}?page={page_number}"
+        response = fetch(session, url, attempts=2)
+        if response is None:
+            if page_number == 0:
+                raise RuntimeError("Impossible de récupérer les actualités. Flux conservé.")
+            break
+        found = extract_article_links(response.text)
+        for candidate in found:
+            if candidate["url"] not in seen:
+                candidates.append(candidate)
+                seen.add(candidate["url"])
+        if len(candidates) >= MAX_CANDIDATES:
+            break
+        if not BeautifulSoup(response.text, "html.parser").select_one(f'a[href="?page={page_number + 1}"]'):
+            break
+        time.sleep(1)
+    candidates = candidates[:MAX_CANDIDATES]
+    print(f"{len(candidates)} liens uniques au total.")
 
     if len(candidates) < 5:
 
@@ -871,13 +830,12 @@ def main():
 
     # IMPORTANT :
     # feed.xml n'est écrit qu'après validation.
-    with open(
-        "feed.xml",
-        "w",
-        encoding="utf-8",
-    ) as file:
-
-        file.write(rss)
+    root = ElementTree.fromstring(rss)
+    if len(root.findall("./channel/item")) != len(articles):
+        raise RuntimeError("RSS invalide. Flux précédent conservé.")
+    temporary = Path("feed.xml.tmp")
+    temporary.write_text(rss, encoding="utf-8")
+    temporary.replace("feed.xml")
 
     print()
     print(
@@ -886,6 +844,19 @@ def main():
 
     print()
     print("=" * 60)
+
+
+def main():
+    with sync_playwright() as playwright:
+        browser = playwright.chromium.launch()
+        try:
+            context = browser.new_context(locale="fr-FR")
+            try:
+                generate(context.new_page())
+            finally:
+                context.close()
+        finally:
+            browser.close()
 
 
 if __name__ == "__main__":
