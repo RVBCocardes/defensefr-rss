@@ -25,21 +25,30 @@ jobs:
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+          cache: pip
       - name: Installer les dépendances et Chromium
         run: |
-          python -m pip install beautifulsoup4 playwright
+          python -m pip install -r requirements.txt
           python -m playwright install --with-deps chromium
-      - name: Générer le flux RSS
-        run: python -u generate_feed.py
-      - name: Enregistrer le flux
+      - name: Exécuter les tests
+        run: python -m unittest -v
+      - name: Configurer GitHub Pages
+        id: pages
+        uses: actions/configure-pages@v6
+      - name: Générer le flux RSS et ses vignettes
+        env:
+          BASE_URL: ${{ steps.pages.outputs.base_url }}
+        run: python -u generate_feed.py --feed-url "${BASE_URL%/}/feed.xml"
+      - name: Enregistrer le flux et les images
         run: |
+          date -u +%Y-%m > last_success_month.txt
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feed.xml
-          git diff --cached --quiet || git commit -m "Mise à jour du flux RSS"
-          git push
-      - name: Configurer GitHub Pages
-        uses: actions/configure-pages@v6
+          git add -A -- feed.xml images/ last_success_month.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "Mise à jour du flux RSS"
+            git push
+          fi
       - name: Préparer les fichiers à publier
         run: |
           mkdir -p "$RUNNER_TEMP/rss-site"
