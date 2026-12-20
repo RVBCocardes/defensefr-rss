@@ -1,400 +1,262 @@
-<?xml version="1.0" encoding="UTF-8"?>
-
-<rss version="2.0"
-     xmlns:media="http://search.yahoo.com/mrss/"
-     xmlns:content="http://purl.org/rss/1.0/modules/content/">
-
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
-
     <title>Ministère des Armées - Actualités</title>
-
     <link>https://www.defense.gouv.fr/actualites</link>
-
     <description>Actualités du Ministère des Armées et des Anciens combattants</description>
-
     <language>fr-fr</language>
-
     <ttl>60</ttl>
-
-    <lastBuildDate>Sun, 20 Dec 2026 06:23:50 +0000</lastBuildDate>
-
-    
+    <lastBuildDate>Sun, 20 Dec 2026 11:40:49 +0000</lastBuildDate>
+    <atom:link href="https://rvbcocardes.github.io/defensefr-rss/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Blessures psychiques : les Invalides renforcent leur offre de soins</title>
       <link>https://www.defense.gouv.fr/actualites/blessures-psychiques-invalides-renforcent-leur-offre-soins</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/blessures-psychiques-invalides-renforcent-leur-offre-soins</guid>
       <pubDate>Fri, 18 Dec 2026 13:52:36 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/2026_DICOD_001_F_010_012.jpg?itok=CB8DTFky" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Depuis le 17 novembre, l’unité de réhabilitation psychique de l’Institution nationale des Invalides (INI) bénéficie de nouveaux locaux d’hospitalisation de jour. Lors du point presse du ministère des Armées et des Anciens combattants, ce 18 décembre, le médecin général inspecteur Sylvain Ausset, directeur de l’INI, et le médecin en chef Marie Boussaud, psychiatre, sont revenus sur cette montée en puissance de l’offre de soins à destination des militaires blessés psychiques.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/blessures-psychiques-invalides-renforcent-leur-offre-soins">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/2026_DICOD_001_F_010_012.jpg?itok=CB8DTFky" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/26a985f3143cbe79b7746c4ec1dad7f0c3baa1d7bb643209b86e59bd2d542238.jpg" type="image/jpeg" length="36360" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/26a985f3143cbe79b7746c4ec1dad7f0c3baa1d7bb643209b86e59bd2d542238.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/26a985f3143cbe79b7746c4ec1dad7f0c3baa1d7bb643209b86e59bd2d542238.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/26a985f3143cbe79b7746c4ec1dad7f0c3baa1d7bb643209b86e59bd2d542238.jpg" alt="Blessures psychiques : les Invalides renforcent leur offre de soins" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Depuis le 17 novembre, l’unité de réhabilitation psychique de l’Institution nationale des Invalides (INI) bénéficie de nouveaux locaux d’hospitalisation de jour. Lors du point presse du ministère des Armées et des Anciens combattants, ce 18 décembre, le médecin général inspecteur Sylvain Ausset, directeur de l’INI, et le médecin en chef Marie Boussaud, psychiatre, sont revenus sur cette montée en puissance de l’offre de soins à destination des militaires blessés psychiques.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/blessures-psychiques-invalides-renforcent-leur-offre-soins"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Justice militaire : 70 ans d’histoire et d’évolution</title>
       <link>https://www.defense.gouv.fr/actualites/justice-militaire-70-ans-dhistoire-devolution</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/justice-militaire-70-ans-dhistoire-devolution</guid>
       <pubDate>Fri, 18 Dec 2026 07:30:00 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/2026_SGA071_COLLOQUE_70_ANS_JUSTICE_MILITAIRE_017.jpg?itok=G2FMyYO0" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Le 10 novembre, le Service de la justice militaire (SJM) a réuni historiens, magistrats, greffiers et représentants étrangers pour ses 70 ans. Au cœur du colloque : comment concilier justice et exigences militaires ?</p>
-<p><a href="https://www.defense.gouv.fr/actualites/justice-militaire-70-ans-dhistoire-devolution">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/2026_SGA071_COLLOQUE_70_ANS_JUSTICE_MILITAIRE_017.jpg?itok=G2FMyYO0" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/40b1778d14d56b8ca4def783b8dada0972bd28b438d2ac05532289d1c5a24dc5.jpg" type="image/jpeg" length="39125" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/40b1778d14d56b8ca4def783b8dada0972bd28b438d2ac05532289d1c5a24dc5.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/40b1778d14d56b8ca4def783b8dada0972bd28b438d2ac05532289d1c5a24dc5.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/40b1778d14d56b8ca4def783b8dada0972bd28b438d2ac05532289d1c5a24dc5.jpg" alt="Justice militaire : 70 ans d’histoire et d’évolution" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 10 novembre, le Service de la justice militaire (SJM) a réuni historiens, magistrats, greffiers et représentants étrangers pour ses 70 ans. Au cœur du colloque : comment concilier justice et exigences militaires ?&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/justice-militaire-70-ans-dhistoire-devolution"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Hommage national à Ginette Kolinka : « Ni silence, ni oubli »</title>
       <link>https://www.defense.gouv.fr/actualites/hommage-national-ginette-kolinka-silence-oubli</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/hommage-national-ginette-kolinka-silence-oubli</guid>
       <pubDate>Thu, 17 Dec 2026 16:32:01 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Hommage%20Kolinka.png?itok=xErhu65q" alt="" style="max-width:100%;height:auto;" /></p>
-<p>L’hommage national à la rescapée Ginette Kolinka s’est déroulé jeudi 17 décembre, aux Invalides. Présidée par le chef de l’État, Emmanuel Macron, la cérémonie a permis de saluer une précieuse passeuse de mémoire qui avait fait de la transmission de l’histoire de la Shoah son combat, notamment à destination des plus jeunes.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/hommage-national-ginette-kolinka-silence-oubli">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Hommage%20Kolinka.png?itok=xErhu65q" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/718731d446baae6dbdf7fdc0a86a32760631490ff3db3bffc3388e752798d1be.jpg" type="image/jpeg" length="38319" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/718731d446baae6dbdf7fdc0a86a32760631490ff3db3bffc3388e752798d1be.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/718731d446baae6dbdf7fdc0a86a32760631490ff3db3bffc3388e752798d1be.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/718731d446baae6dbdf7fdc0a86a32760631490ff3db3bffc3388e752798d1be.jpg" alt="Hommage national à Ginette Kolinka : « Ni silence, ni oubli »" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;L’hommage national à la rescapée Ginette Kolinka s’est déroulé jeudi 17 décembre, aux Invalides. Présidée par le chef de l’État, Emmanuel Macron, la cérémonie a permis de saluer une précieuse passeuse de mémoire qui avait fait de la transmission de l’histoire de la Shoah son combat, notamment à destination des plus jeunes.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/hommage-national-ginette-kolinka-silence-oubli"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
-      <title>Décès de Ginette Kolinka : une voix s&apos;éteint, sa mémoire demeure</title>
+      <title>Décès de Ginette Kolinka : une voix s'éteint, sa mémoire demeure</title>
       <link>https://www.defense.gouv.fr/actualites/deces-ginette-kolinka-voix-seteint-sa-memoire-demeure</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/deces-ginette-kolinka-voix-seteint-sa-memoire-demeure</guid>
       <pubDate>Thu, 17 Dec 2026 16:10:10 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/2026_Ginette%20KOLINKA%20a%CC%80%20L%20INI.jpg?itok=jI9SQO2n" alt="" style="max-width:100%;height:auto;" /></p>
-<p>L’auteure et rescapée de la Shoah est décédée le 9 décembre à 101 ans. Retour sur un parcours hors normes, jalonné de drames et de joies. Une vie de résilience, qui concentre à elle seule une mémoire précieuse à transmettre aux jeunes générations.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/deces-ginette-kolinka-voix-seteint-sa-memoire-demeure">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/2026_Ginette%20KOLINKA%20a%CC%80%20L%20INI.jpg?itok=jI9SQO2n" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/49b8a1a38a85738d9eb6c1c0fafdf6d19f5e23baddc4dc359d9ee90663d9486e.jpg" type="image/jpeg" length="46104" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/49b8a1a38a85738d9eb6c1c0fafdf6d19f5e23baddc4dc359d9ee90663d9486e.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/49b8a1a38a85738d9eb6c1c0fafdf6d19f5e23baddc4dc359d9ee90663d9486e.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/49b8a1a38a85738d9eb6c1c0fafdf6d19f5e23baddc4dc359d9ee90663d9486e.jpg" alt="Décès de Ginette Kolinka : une voix s&amp;#x27;éteint, sa mémoire demeure" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;L’auteure et rescapée de la Shoah est décédée le 9 décembre à 101 ans. Retour sur un parcours hors normes, jalonné de drames et de joies. Une vie de résilience, qui concentre à elle seule une mémoire précieuse à transmettre aux jeunes générations.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/deces-ginette-kolinka-voix-seteint-sa-memoire-demeure"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Soutien à l’Ukraine : la coalition antibalistique accélère le développement du système Freyja</title>
       <link>https://www.defense.gouv.fr/actualites/soutien-lukraine-coalition-antibalistique-accelere-developpement-du-systeme-freyja</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/soutien-lukraine-coalition-antibalistique-accelere-developpement-du-systeme-freyja</guid>
       <pubDate>Thu, 17 Dec 2026 08:29:37 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/PhotoFreyja.jpg?itok=Wj8EUW8d" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Mercredi 16 décembre, Alice Rufo, ministre déléguée auprès de la ministre des Armées et des anciens combattants a présidé une réunion clôturée par le président de la République, Emmanuel Macron, et son homologue ukrainien, Volodymyr Zelensky, de la coalition antibalistique. Accélération de l’intégration industrielle, création d’un siège opérationnel au Danemark et renforcement des livraisons de matériels militaires à l’Ukraine figurent parmi les principales annonces.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/soutien-lukraine-coalition-antibalistique-accelere-developpement-du-systeme-freyja">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/PhotoFreyja.jpg?itok=Wj8EUW8d" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/2c0e3edd159b3d410a7001a5df162f8f40c7fcfb10eaaa0f989cc0aa81986084.jpg" type="image/jpeg" length="72132" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/2c0e3edd159b3d410a7001a5df162f8f40c7fcfb10eaaa0f989cc0aa81986084.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/2c0e3edd159b3d410a7001a5df162f8f40c7fcfb10eaaa0f989cc0aa81986084.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/2c0e3edd159b3d410a7001a5df162f8f40c7fcfb10eaaa0f989cc0aa81986084.jpg" alt="Soutien à l’Ukraine : la coalition antibalistique accélère le développement du système Freyja" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Mercredi 16 décembre, Alice Rufo, ministre déléguée auprès de la ministre des Armées et des anciens combattants a présidé une réunion clôturée par le président de la République, Emmanuel Macron, et son homologue ukrainien, Volodymyr Zelensky, de la coalition antibalistique. Accélération de l’intégration industrielle, création d’un siège opérationnel au Danemark et renforcement des livraisons de matériels militaires à l’Ukraine figurent parmi les principales annonces.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/soutien-lukraine-coalition-antibalistique-accelere-developpement-du-systeme-freyja"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Militaires et Justes parmi les nations : une plaque commémorative dévoilée à Balard</title>
       <link>https://www.defense.gouv.fr/actualites/militaires-justes-parmi-nations-plaque-commemorative-devoilee-balard</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/militaires-justes-parmi-nations-plaque-commemorative-devoilee-balard</guid>
       <pubDate>Mon, 14 Dec 2026 16:13:04 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/20261214_ECPAD_de%CC%81voilement%20plaque%20Justes_Enzo%20Lemesle.JPG?itok=UeGb2BCf" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Les ministres Alice Rufo et Aurore Bergé ont dévoilé, lundi 14 décembre, sur le site de Balard, la plaque commémorative aux « Justes parmi les nations » du ministère des Armées. Hommage a ainsi été rendu aux quarante-quatre militaires et aux deux civils de la défense qui ont sauvé des Juifs durant la Seconde Guerre mondiale.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/militaires-justes-parmi-nations-plaque-commemorative-devoilee-balard">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/20261214_ECPAD_de%CC%81voilement%20plaque%20Justes_Enzo%20Lemesle.JPG?itok=UeGb2BCf" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/a0b4f3e4ce9b9be0e1ea9e371c66c6a499905a4f0675de368a28772071728a5e.jpg" type="image/jpeg" length="55655" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/a0b4f3e4ce9b9be0e1ea9e371c66c6a499905a4f0675de368a28772071728a5e.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/a0b4f3e4ce9b9be0e1ea9e371c66c6a499905a4f0675de368a28772071728a5e.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/a0b4f3e4ce9b9be0e1ea9e371c66c6a499905a4f0675de368a28772071728a5e.jpg" alt="Militaires et Justes parmi les nations : une plaque commémorative dévoilée à Balard" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Les ministres Alice Rufo et Aurore Bergé ont dévoilé, lundi 14 décembre, sur le site de Balard, la plaque commémorative aux « Justes parmi les nations » du ministère des Armées. Hommage a ainsi été rendu aux quarante-quatre militaires et aux deux civils de la défense qui ont sauvé des Juifs durant la Seconde Guerre mondiale.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/militaires-justes-parmi-nations-plaque-commemorative-devoilee-balard"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Opération Sentinelle : une décennie d’engagement sur le territoire national</title>
       <link>https://www.defense.gouv.fr/actualites/operation-sentinelle-decennie-dengagement-territoire-national</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/operation-sentinelle-decennie-dengagement-territoire-national</guid>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Sentinelle%20-%20M%C3%A9moire%20Vive%20-%201.jpg?h=f3e1135c&amp;itok=MAeLSeG1" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Lancée après les attentats de janvier 2015, l’opération Sentinelle a mobilisé jusqu’à 10 000 militaires sur le territoire national, en appui des forces de sécurité intérieure. Comment cette mission d’urgence s’est-elle inscrite dans la durée ? Témoignages de militaires et analyse de son évolution.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/operation-sentinelle-decennie-dengagement-territoire-national">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Sentinelle%20-%20M%C3%A9moire%20Vive%20-%201.jpg?h=f3e1135c&amp;itok=MAeLSeG1" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/a1968cd1cc54b554b05d08c78b8f06b899dd4c9f69d44e55bc085efef532589c.jpg" type="image/jpeg" length="48942" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/a1968cd1cc54b554b05d08c78b8f06b899dd4c9f69d44e55bc085efef532589c.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/a1968cd1cc54b554b05d08c78b8f06b899dd4c9f69d44e55bc085efef532589c.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/a1968cd1cc54b554b05d08c78b8f06b899dd4c9f69d44e55bc085efef532589c.jpg" alt="Opération Sentinelle : une décennie d’engagement sur le territoire national" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Lancée après les attentats de janvier 2015, l’opération Sentinelle a mobilisé jusqu’à 10 000 militaires sur le territoire national, en appui des forces de sécurité intérieure. Comment cette mission d’urgence s’est-elle inscrite dans la durée ? Témoignages de militaires et analyse de son évolution.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/operation-sentinelle-decennie-dengagement-territoire-national"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>KOALICJA 26 : les enseignements tactiques d’un exercice multinational</title>
       <link>https://www.defense.gouv.fr/actualites/koalicja-26-enseignements-tactiques-dun-exercice-multinational</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/koalicja-26-enseignements-tactiques-dun-exercice-multinational</guid>
       <pubDate>Fri, 11 Dec 2026 17:27:05 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/photo-point-presse-koalicja.jpg?itok=ktEmg1L5" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Du 9 au 22 novembre 2026, en Pologne, l’exercice multinational KOALICJA 26 a réuni 2800 militaires de 11 nations sous commandement franco-britannique. Les généraux Bruno Helluy et Julien Fourneret reviennent sur les enseignements tactiques des composantes terrestre et aérienne de ce premier exercice opérationnel de la Force multinationale pour l’Ukraine (MNF-U).</p>
-<p><a href="https://www.defense.gouv.fr/actualites/koalicja-26-enseignements-tactiques-dun-exercice-multinational">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/photo-point-presse-koalicja.jpg?itok=ktEmg1L5" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/d46d799a835f7048947d58ba9a4e5a5c18a1bc54829ce4dbc8e578447f80d20e.jpg" type="image/jpeg" length="41997" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/d46d799a835f7048947d58ba9a4e5a5c18a1bc54829ce4dbc8e578447f80d20e.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/d46d799a835f7048947d58ba9a4e5a5c18a1bc54829ce4dbc8e578447f80d20e.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/d46d799a835f7048947d58ba9a4e5a5c18a1bc54829ce4dbc8e578447f80d20e.jpg" alt="KOALICJA 26 : les enseignements tactiques d’un exercice multinational" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Du 9 au 22 novembre 2026, en Pologne, l’exercice multinational KOALICJA 26 a réuni 2800 militaires de 11 nations sous commandement franco-britannique. Les généraux Bruno Helluy et Julien Fourneret reviennent sur les enseignements tactiques des composantes terrestre et aérienne de ce premier exercice opérationnel de la Force multinationale pour l’Ukraine (MNF-U).&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/koalicja-26-enseignements-tactiques-dun-exercice-multinational"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Déplacement du secrétaire général de l’OTAN et des ambassadeurs du Conseil de l’Atlantique Nord à l’Île Longue</title>
       <link>https://www.defense.gouv.fr/actualites/deplacement-du-secretaire-general-lotan-ambassadeurs-du-conseil-latlantique-nord-lile-longue</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/deplacement-du-secretaire-general-lotan-ambassadeurs-du-conseil-latlantique-nord-lile-longue</guid>
       <pubDate>Fri, 11 Dec 2026 10:29:26 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/19029.jpg?itok=qWCcTOoO" alt="" style="max-width:100%;height:auto;" /></p>
-<p>À l’invitation de Catherine Vautrin, ministre des Armées et des Anciens combattants, le secrétaire général de l’OTAN, Mark Rutte, et les ambassadeurs des pays alliés ont échangé sur les capacités de la dissuasion nucléaire française et sa contribution à la sécurité de l’Alliance.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/deplacement-du-secretaire-general-lotan-ambassadeurs-du-conseil-latlantique-nord-lile-longue">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/19029.jpg?itok=qWCcTOoO" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/261d96df9609f99e62f50c079214686bf5f48d2c54b67917c6e0934805cb3047.jpg" type="image/jpeg" length="54395" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/261d96df9609f99e62f50c079214686bf5f48d2c54b67917c6e0934805cb3047.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/261d96df9609f99e62f50c079214686bf5f48d2c54b67917c6e0934805cb3047.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/261d96df9609f99e62f50c079214686bf5f48d2c54b67917c6e0934805cb3047.jpg" alt="Déplacement du secrétaire général de l’OTAN et des ambassadeurs du Conseil de l’Atlantique Nord à l’Île Longue" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;À l’invitation de Catherine Vautrin, ministre des Armées et des Anciens combattants, le secrétaire général de l’OTAN, Mark Rutte, et les ambassadeurs des pays alliés ont échangé sur les capacités de la dissuasion nucléaire française et sa contribution à la sécurité de l’Alliance.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/deplacement-du-secretaire-general-lotan-ambassadeurs-du-conseil-latlantique-nord-lile-longue"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Emmanuel Macron appelle à accélérer la transformation des armées</title>
       <link>https://www.defense.gouv.fr/actualites/emmanuel-macron-appelle-accelerer-transformation-armees</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/emmanuel-macron-appelle-accelerer-transformation-armees</guid>
       <pubDate>Thu, 10 Dec 2026 16:35:07 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Discours%20PR.png?itok=WoRxtTyx" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Le 10 décembre, à l’occasion du 150e anniversaire de la création de l&apos;Ecole de guerre, à Paris, le Président de la République, Emmanuel Macron, a appelé à un « effort existentiel » de transformation des armées, face à la généralisation massive et rapide de l’usage de l’intelligence artificielle (IA), des drones et des robots.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/emmanuel-macron-appelle-accelerer-transformation-armees">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Discours%20PR.png?itok=WoRxtTyx" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/0d9913fdd34842aa6c5ae6866a86a56bb60f7653a06b335dcce67a5ba7763ad4.jpg" type="image/jpeg" length="21510" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/0d9913fdd34842aa6c5ae6866a86a56bb60f7653a06b335dcce67a5ba7763ad4.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/0d9913fdd34842aa6c5ae6866a86a56bb60f7653a06b335dcce67a5ba7763ad4.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/0d9913fdd34842aa6c5ae6866a86a56bb60f7653a06b335dcce67a5ba7763ad4.jpg" alt="Emmanuel Macron appelle à accélérer la transformation des armées" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Le 10 décembre, à l’occasion du 150e anniversaire de la création de l&amp;#x27;Ecole de guerre, à Paris, le Président de la République, Emmanuel Macron, a appelé à un « effort existentiel » de transformation des armées, face à la généralisation massive et rapide de l’usage de l’intelligence artificielle (IA), des drones et des robots.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/emmanuel-macron-appelle-accelerer-transformation-armees"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>JDEF : le dernier épisode de l’année célèbre les 400 ans de la Marine nationale</title>
       <link>https://www.defense.gouv.fr/actualites/jdef-dernier-episode-lannee-celebre-400-ans-marine-nationale</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/jdef-dernier-episode-lannee-celebre-400-ans-marine-nationale</guid>
       <pubDate>Wed, 09 Dec 2026 14:12:52 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/JDEF---dec-2026-breve.jpg?itok=d67NrWTc" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Ce mois-ci dans le Journal de la défense, découvrez un reportage consacré aux 400 ans de la Marine nationale. Née en 1626 sous l&apos;impulsion du cardinal de Richelieu, elle célèbre en 2026 quatre siècles d&apos;histoire, d&apos;innovations et d&apos;engagement sur toutes les océans mais aussi au cœur des territoires.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/jdef-dernier-episode-lannee-celebre-400-ans-marine-nationale">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/JDEF---dec-2026-breve.jpg?itok=d67NrWTc" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/eceb7c4945ce4ec7c80b7369d289275c48cdeb6d5d51ba960b77c09b312ddec2.jpg" type="image/jpeg" length="41009" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/eceb7c4945ce4ec7c80b7369d289275c48cdeb6d5d51ba960b77c09b312ddec2.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/eceb7c4945ce4ec7c80b7369d289275c48cdeb6d5d51ba960b77c09b312ddec2.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/eceb7c4945ce4ec7c80b7369d289275c48cdeb6d5d51ba960b77c09b312ddec2.jpg" alt="JDEF : le dernier épisode de l’année célèbre les 400 ans de la Marine nationale" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Ce mois-ci dans le Journal de la défense, découvrez un reportage consacré aux 400 ans de la Marine nationale. Née en 1626 sous l&amp;#x27;impulsion du cardinal de Richelieu, elle célèbre en 2026 quatre siècles d&amp;#x27;histoire, d&amp;#x27;innovations et d&amp;#x27;engagement sur toutes les océans mais aussi au cœur des territoires.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/jdef-dernier-episode-lannee-celebre-400-ans-marine-nationale"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
-      <title>Mission cinéma : quand la création rencontre l&apos;engagement</title>
+      <title>Mission cinéma : quand la création rencontre l'engagement</title>
       <link>https://www.defense.gouv.fr/actualites/mission-cinema-quand-creation-rencontre-lengagement</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/mission-cinema-quand-creation-rencontre-lengagement</guid>
       <pubDate>Wed, 09 Dec 2026 11:21:30 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/_2KZ3422.jpg?itok=e96wngkr" alt="" style="max-width:100%;height:auto;" /></p>
-<p>La mission cinéma et industries créatives (MCIC) du ministère des Armées a fêté le 8 décembre son dixième anniversaire, à l’hôtel de Brienne. Civils et militaires, réalisateurs, producteurs et acteurs étaient réunis pour rendre hommage à cette cellule qui constitue un point d’entrée des professionnels de la culture auprès du monde militaire.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/mission-cinema-quand-creation-rencontre-lengagement">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/_2KZ3422.jpg?itok=e96wngkr" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/a9f679b0bfeee69ff6130e43682b7a05d8c175dfff4580fa046bb88f6281ca30.jpg" type="image/jpeg" length="52510" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/a9f679b0bfeee69ff6130e43682b7a05d8c175dfff4580fa046bb88f6281ca30.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/a9f679b0bfeee69ff6130e43682b7a05d8c175dfff4580fa046bb88f6281ca30.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/a9f679b0bfeee69ff6130e43682b7a05d8c175dfff4580fa046bb88f6281ca30.jpg" alt="Mission cinéma : quand la création rencontre l&amp;#x27;engagement" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;La mission cinéma et industries créatives (MCIC) du ministère des Armées a fêté le 8 décembre son dixième anniversaire, à l’hôtel de Brienne. Civils et militaires, réalisateurs, producteurs et acteurs étaient réunis pour rendre hommage à cette cellule qui constitue un point d’entrée des professionnels de la culture auprès du monde militaire.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/mission-cinema-quand-creation-rencontre-lengagement"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Manipulation de l‘information : la France veut renforcer ses capacités de détection et de riposte</title>
       <link>https://www.defense.gouv.fr/actualites/manipulation-linformation-france-veut-renforcer-ses-capacites-detection-riposte</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/manipulation-linformation-france-veut-renforcer-ses-capacites-detection-riposte</guid>
       <pubDate>Mon, 07 Dec 2026 07:30:00 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Illustration%20d%C3%A9sinformation.jpg?itok=iWzLxvl8" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Face à l’évolution des menaces informationnelles, le deuxième cycle de lutte contre la manipulation de l’information (LMI) a été lancé le 6 novembre 2026 au Campus Cyber, à La Défense. L’objectif est de construire une réponse coordonnée en associant institutions, chercheurs, acteurs privés et société civile.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/manipulation-linformation-france-veut-renforcer-ses-capacites-detection-riposte">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Illustration%20d%C3%A9sinformation.jpg?itok=iWzLxvl8" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/66a5581a35b7347835ce0200a276488fe9bc287640f06833f68cbc8ae97bf6dc.jpg" type="image/jpeg" length="53192" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/66a5581a35b7347835ce0200a276488fe9bc287640f06833f68cbc8ae97bf6dc.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/66a5581a35b7347835ce0200a276488fe9bc287640f06833f68cbc8ae97bf6dc.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/66a5581a35b7347835ce0200a276488fe9bc287640f06833f68cbc8ae97bf6dc.jpg" alt="Manipulation de l‘information : la France veut renforcer ses capacités de détection et de riposte" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Face à l’évolution des menaces informationnelles, le deuxième cycle de lutte contre la manipulation de l’information (LMI) a été lancé le 6 novembre 2026 au Campus Cyber, à La Défense. L’objectif est de construire une réponse coordonnée en associant institutions, chercheurs, acteurs privés et société civile.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/manipulation-linformation-france-veut-renforcer-ses-capacites-detection-riposte"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
-      <title>Préparation opérationnelle : les soignants militaires s&apos;entraînent à déployer l&apos;antenne chirurgicale Elytron</title>
+      <title>Préparation opérationnelle : les soignants militaires s'entraînent à déployer l'antenne chirurgicale Elytron</title>
       <link>https://www.defense.gouv.fr/actualites/preparation-operationnelle-soignants-militaires-sentrainent-deployer-lantenne-chirurgicale-elytron</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/preparation-operationnelle-soignants-militaires-sentrainent-deployer-lantenne-chirurgicale-elytron</guid>
       <pubDate>Wed, 02 Dec 2026 08:00:00 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Elytron%20-%20soignants%20militaires%201_upscayl_4x_upscayl-standard-4x.jpg?itok=KOqJ3kcL" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Mi-septembre 2026, sur la base vie Sainte-Anne (Toulon), des soignants militaires ont consacré une semaine à leur préparation opérationnelle. Durant une semaine, l’équipe d’une antenne chirurgicale aérotransportable du Service de santé des armées (SSA) et une équipe du régiment médical de l’armée de Terre se sont entraînées au montage et au démontage des unités médicales opérationnelles de niveau 2, de nouvelle génération, dans des conteneurs Elytron.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/preparation-operationnelle-soignants-militaires-sentrainent-deployer-lantenne-chirurgicale-elytron">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Elytron%20-%20soignants%20militaires%201_upscayl_4x_upscayl-standard-4x.jpg?itok=KOqJ3kcL" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/f48d458a1bfe3a4eccaf607425e3a407a533a7dd7469c3b48fb6e1462e02e868.jpg" type="image/jpeg" length="62132" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/f48d458a1bfe3a4eccaf607425e3a407a533a7dd7469c3b48fb6e1462e02e868.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/f48d458a1bfe3a4eccaf607425e3a407a533a7dd7469c3b48fb6e1462e02e868.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/f48d458a1bfe3a4eccaf607425e3a407a533a7dd7469c3b48fb6e1462e02e868.jpg" alt="Préparation opérationnelle : les soignants militaires s&amp;#x27;entraînent à déployer l&amp;#x27;antenne chirurgicale Elytron" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Mi-septembre 2026, sur la base vie Sainte-Anne (Toulon), des soignants militaires ont consacré une semaine à leur préparation opérationnelle. Durant une semaine, l’équipe d’une antenne chirurgicale aérotransportable du Service de santé des armées (SSA) et une équipe du régiment médical de l’armée de Terre se sont entraînées au montage et au démontage des unités médicales opérationnelles de niveau 2, de nouvelle génération, dans des conteneurs Elytron.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/preparation-operationnelle-soignants-militaires-sentrainent-deployer-lantenne-chirurgicale-elytron"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Haute intensité : le Service de santé des armées repense la prise en charge des blessés de guerre</title>
       <link>https://www.defense.gouv.fr/actualites/haute-intensite-service-sante-armees-repense-prise-charge-blesses-guerre</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/haute-intensite-service-sante-armees-repense-prise-charge-blesses-guerre</guid>
       <pubDate>Tue, 01 Dec 2026 10:05:56 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/focus%20SSA.JPG?itok=abrD1Joe" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Face au retour de la haute intensité, le Service de santé des armées (SSA) adapte son modèle pour se préparer à l&apos;arrivée massive de blessés et à des conditions d’engagement plus ardues. Évacuations, stocks, numérique, intelligence artificielle, prévention : le médecin général des armées Jacques Margery, directeur central du SSA, détaille les transformations engagées pour garantir la continuité des soins, de la prise en charge au plus près des combats jusqu’à la réadaptation.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/haute-intensite-service-sante-armees-repense-prise-charge-blesses-guerre">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/focus%20SSA.JPG?itok=abrD1Joe" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/ce25718d352b55bddec66c0b658fa7347b5bbd634a0b38d5e90a847b5ab9f409.jpg" type="image/jpeg" length="55633" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/ce25718d352b55bddec66c0b658fa7347b5bbd634a0b38d5e90a847b5ab9f409.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/ce25718d352b55bddec66c0b658fa7347b5bbd634a0b38d5e90a847b5ab9f409.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/ce25718d352b55bddec66c0b658fa7347b5bbd634a0b38d5e90a847b5ab9f409.jpg" alt="Haute intensité : le Service de santé des armées repense la prise en charge des blessés de guerre" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Face au retour de la haute intensité, le Service de santé des armées (SSA) adapte son modèle pour se préparer à l&amp;#x27;arrivée massive de blessés et à des conditions d’engagement plus ardues. Évacuations, stocks, numérique, intelligence artificielle, prévention : le médecin général des armées Jacques Margery, directeur central du SSA, détaille les transformations engagées pour garantir la continuité des soins, de la prise en charge au plus près des combats jusqu’à la réadaptation.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/haute-intensite-service-sante-armees-repense-prise-charge-blesses-guerre"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Soigner sous le feu : le Service de santé des armées face à la haute intensité</title>
       <link>https://www.defense.gouv.fr/actualites/soigner-feu-service-sante-armees-face-haute-intensite</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/soigner-feu-service-sante-armees-face-haute-intensite</guid>
       <pubDate>Tue, 01 Dec 2026 08:00:00 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Article%20SSA%20ED21%40Lise%20Cunchon%20SSA%20Defense.jpg?itok=4IxqmH2K" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Afflux de blessés, évacuations complexes, structures médicales menacées, comment soigner lors d’un conflit majeur ? Du champ de bataille jusqu’au territoire national, le Service de santé des armées (SSA) adapte son modèle, en coordination avec les Alliés et le système de santé civil, en se préparant à une médecine de guerre pensée pour la haute intensité.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/soigner-feu-service-sante-armees-face-haute-intensite">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Article%20SSA%20ED21%40Lise%20Cunchon%20SSA%20Defense.jpg?itok=4IxqmH2K" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/6483abf8b6c4df132c96d3e7f87523632897861b78e1dd479f4035f328101be8.jpg" type="image/jpeg" length="78076" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/6483abf8b6c4df132c96d3e7f87523632897861b78e1dd479f4035f328101be8.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/6483abf8b6c4df132c96d3e7f87523632897861b78e1dd479f4035f328101be8.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/6483abf8b6c4df132c96d3e7f87523632897861b78e1dd479f4035f328101be8.jpg" alt="Soigner sous le feu : le Service de santé des armées face à la haute intensité" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Afflux de blessés, évacuations complexes, structures médicales menacées, comment soigner lors d’un conflit majeur ? Du champ de bataille jusqu’au territoire national, le Service de santé des armées (SSA) adapte son modèle, en coordination avec les Alliés et le système de santé civil, en se préparant à une médecine de guerre pensée pour la haute intensité.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/soigner-feu-service-sante-armees-face-haute-intensite"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Koalicja 26 : la force multinationale pour l’Ukraine démontre sa crédibilité opérationnelle</title>
       <link>https://www.defense.gouv.fr/actualites/koalicja-26-force-multinationale-lukraine-demontre-sa-credibilite-operationnelle</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/koalicja-26-force-multinationale-lukraine-demontre-sa-credibilite-operationnelle</guid>
       <pubDate>Fri, 27 Nov 2026 05:56:02 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/2026_TNIM_048_A_023_001-PAO.jpg?h=37a64304&amp;itok=-DL4H-Mp" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Du 9 au 22 novembre, l’exercice Koalicja 26 a réuni 2 800 militaires de onze nations sous commandement franco-britannique. À l’occasion du point presse du ministère des Armées et des Anciens combattants, ce jeudi 26 novembre, le général Armel Dirou, commandant en second de la force multinationale pour l’Ukraine (MNF-U), est revenu sur les principaux enseignements de cet entraînement et les prochaines étapes de sa préparation opérationnelle.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/koalicja-26-force-multinationale-lukraine-demontre-sa-credibilite-operationnelle">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/2026_TNIM_048_A_023_001-PAO.jpg?h=37a64304&amp;itok=-DL4H-Mp" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/cbaf5203d3228354af92094034aecc60b436c2aa2c5f31d381307f3908f88218.jpg" type="image/jpeg" length="53486" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/cbaf5203d3228354af92094034aecc60b436c2aa2c5f31d381307f3908f88218.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/cbaf5203d3228354af92094034aecc60b436c2aa2c5f31d381307f3908f88218.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/cbaf5203d3228354af92094034aecc60b436c2aa2c5f31d381307f3908f88218.jpg" alt="Koalicja 26 : la force multinationale pour l’Ukraine démontre sa crédibilité opérationnelle" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Du 9 au 22 novembre, l’exercice Koalicja 26 a réuni 2 800 militaires de onze nations sous commandement franco-britannique. À l’occasion du point presse du ministère des Armées et des Anciens combattants, ce jeudi 26 novembre, le général Armel Dirou, commandant en second de la force multinationale pour l’Ukraine (MNF-U), est revenu sur les principaux enseignements de cet entraînement et les prochaines étapes de sa préparation opérationnelle.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/koalicja-26-force-multinationale-lukraine-demontre-sa-credibilite-operationnelle"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Salon des maires : les armées, partenaires essentiels des territoires</title>
       <link>https://www.defense.gouv.fr/actualites/salon-maires-armees-partenaires-essentiels-territoires</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/salon-maires-armees-partenaires-essentiels-territoires</guid>
       <pubDate>Thu, 26 Nov 2026 08:00:00 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/SDM%20photo%201.jpg?itok=q8L3jb1b" alt="" style="max-width:100%;height:auto;" /></p>
-<p>À l’occasion du Salon des maires, le 25 novembre à Paris, Catherine Vautrin, ministre des Armées et des Anciens combattants, a rappelé les liens étroits entre les armées, les élus et les acteurs économiques. De la gestion des crises à l’emploi, en passant par l’industrie et la jeunesse, la présence des forces dans les territoires contribue directement à leur vitalité.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/salon-maires-armees-partenaires-essentiels-territoires">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/SDM%20photo%201.jpg?itok=q8L3jb1b" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/16967cc2e2787f27395437b8e1ff41a1831f0346fcfae6153671e6be025d0db3.jpg" type="image/jpeg" length="70342" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/16967cc2e2787f27395437b8e1ff41a1831f0346fcfae6153671e6be025d0db3.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/16967cc2e2787f27395437b8e1ff41a1831f0346fcfae6153671e6be025d0db3.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/16967cc2e2787f27395437b8e1ff41a1831f0346fcfae6153671e6be025d0db3.jpg" alt="Salon des maires : les armées, partenaires essentiels des territoires" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;À l’occasion du Salon des maires, le 25 novembre à Paris, Catherine Vautrin, ministre des Armées et des Anciens combattants, a rappelé les liens étroits entre les armées, les élus et les acteurs économiques. De la gestion des crises à l’emploi, en passant par l’industrie et la jeunesse, la présence des forces dans les territoires contribue directement à leur vitalité.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/salon-maires-armees-partenaires-essentiels-territoires"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>[Defcast] Commander la plus grande base aérienne de France</title>
       <link>https://www.defense.gouv.fr/actualites/defcast-commander-plus-grande-base-aerienne-france</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/defcast-commander-plus-grande-base-aerienne-france</guid>
       <pubDate>Wed, 25 Nov 2026 09:06:48 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/breve_DEFCAST-novembre-26.jpg?itok=CmllecEG" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Pour ce nouveau podcast, nous vous donnons rendez-vous dans les Bouches-du-Rhône, sur la base aérienne 125 d&apos;Istres, la plus grande base de France, afin d’échanger avec celui qui la commande depuis cet été, le général de brigade aérienne Yann Malard. Ensemble nous allons parler des multiples missions de cette emprise militaire considérée comme hors normes et revenir sur sa carrière de pilote de chasse qui l’a amené à voler sur Mirage 2000D, Rafale mais également A-10 américain.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/defcast-commander-plus-grande-base-aerienne-france">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/breve_DEFCAST-novembre-26.jpg?itok=CmllecEG" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/78dfa7db8124e17aa784205e4309458885b1d95eca35103bd778b1578326d9ea.jpg" type="image/jpeg" length="37310" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/78dfa7db8124e17aa784205e4309458885b1d95eca35103bd778b1578326d9ea.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/78dfa7db8124e17aa784205e4309458885b1d95eca35103bd778b1578326d9ea.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/78dfa7db8124e17aa784205e4309458885b1d95eca35103bd778b1578326d9ea.jpg" alt="[Defcast] Commander la plus grande base aérienne de France" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Pour ce nouveau podcast, nous vous donnons rendez-vous dans les Bouches-du-Rhône, sur la base aérienne 125 d&amp;#x27;Istres, la plus grande base de France, afin d’échanger avec celui qui la commande depuis cet été, le général de brigade aérienne Yann Malard. Ensemble nous allons parler des multiples missions de cette emprise militaire considérée comme hors normes et revenir sur sa carrière de pilote de chasse qui l’a amené à voler sur Mirage 2000D, Rafale mais également A-10 américain.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/defcast-commander-plus-grande-base-aerienne-france"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>[Journal de la Défense] Reportage sur les démineurs militaires</title>
       <link>https://www.defense.gouv.fr/actualites/journal-defense-reportage-demineurs-militaires</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/journal-defense-reportage-demineurs-militaires</guid>
       <pubDate>Mon, 23 Nov 2026 07:30:00 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/breve-JDEF---nov-2026.jpg?itok=fjbZkJVV" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Aujourd’hui encore, les mines représentent un potentiel de destruction important malgré un coût de fabrication pourtant dérisoire. La lutte anti-mines constitue donc une compétence indispensable pour les armées. Ce mois-ci le Journal de la Défense consacre un reportage aux démineurs militaires. Formations, missions opérationnelles et innovations : découvrez en vidéo ce métier essentiel et exigeant.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/journal-defense-reportage-demineurs-militaires">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/breve-JDEF---nov-2026.jpg?itok=fjbZkJVV" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/05c97aff82feec1c98b7cc33cb16711ac409c1ed5b13e023b23f540777469683.jpg" type="image/jpeg" length="19638" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/05c97aff82feec1c98b7cc33cb16711ac409c1ed5b13e023b23f540777469683.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/05c97aff82feec1c98b7cc33cb16711ac409c1ed5b13e023b23f540777469683.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/05c97aff82feec1c98b7cc33cb16711ac409c1ed5b13e023b23f540777469683.jpg" alt="[Journal de la Défense] Reportage sur les démineurs militaires" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Aujourd’hui encore, les mines représentent un potentiel de destruction important malgré un coût de fabrication pourtant dérisoire. La lutte anti-mines constitue donc une compétence indispensable pour les armées. Ce mois-ci le Journal de la Défense consacre un reportage aux démineurs militaires. Formations, missions opérationnelles et innovations : découvrez en vidéo ce métier essentiel et exigeant.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/journal-defense-reportage-demineurs-militaires"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Exercice Taranis 26 : l’armée de l’Air et de l’Espace se prépare au combat de haute intensité</title>
       <link>https://www.defense.gouv.fr/actualites/exercice-taranis-26-larmee-lair-lespace-se-prepare-au-combat-haute-intensite</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/exercice-taranis-26-larmee-lair-lespace-se-prepare-au-combat-haute-intensite</guid>
       <pubDate>Fri, 20 Nov 2026 10:01:53 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Exercice%20Taranis%2026%20-%201.jpg?itok=jPsBKyGR" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Du 30 novembre au 10 décembre 2026, l’armée de l’Air et de l’Espace conduira l’exercice Taranis 26, mobilisant plus de 400 militaires et une trentaine d’aéronefs. Présenté ce jeudi 19 novembre lors d’un point presse par la générale de brigade aérienne Solène Le Floch, commandant la brigade aérienne d’assaut et de projection (BAAP), cet entraînement vise à éprouver les capacités du transport aérien militaire à conduire des opérations dans un environnement de haute intensité.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/exercice-taranis-26-larmee-lair-lespace-se-prepare-au-combat-haute-intensite">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Exercice%20Taranis%2026%20-%201.jpg?itok=jPsBKyGR" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/80160b622abb49c7895c6e0f4d120fbcd8eaf04514edeb62ac8d4f6dbf89bbe6.jpg" type="image/jpeg" length="27651" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/80160b622abb49c7895c6e0f4d120fbcd8eaf04514edeb62ac8d4f6dbf89bbe6.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/80160b622abb49c7895c6e0f4d120fbcd8eaf04514edeb62ac8d4f6dbf89bbe6.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/80160b622abb49c7895c6e0f4d120fbcd8eaf04514edeb62ac8d4f6dbf89bbe6.jpg" alt="Exercice Taranis 26 : l’armée de l’Air et de l’Espace se prépare au combat de haute intensité" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Du 30 novembre au 10 décembre 2026, l’armée de l’Air et de l’Espace conduira l’exercice Taranis 26, mobilisant plus de 400 militaires et une trentaine d’aéronefs. Présenté ce jeudi 19 novembre lors d’un point presse par la générale de brigade aérienne Solène Le Floch, commandant la brigade aérienne d’assaut et de projection (BAAP), cet entraînement vise à éprouver les capacités du transport aérien militaire à conduire des opérations dans un environnement de haute intensité.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/exercice-taranis-26-larmee-lair-lespace-se-prepare-au-combat-haute-intensite"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Face aux menaces hybrides, les armées au défi de la souveraineté numérique</title>
       <link>https://www.defense.gouv.fr/actualites/face-aux-menaces-hybrides-armees-au-defi-souverainete-numerique</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/face-aux-menaces-hybrides-armees-au-defi-souverainete-numerique</guid>
       <pubDate>Thu, 19 Nov 2026 08:00:00 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/ED21%20pas%20si%20simple-%20Souverainet%C3%A9%20num%C3%A9rique.jpg?itok=dD1V0zui" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Du 16 au 19 novembre, des experts civils et militaires ont abordé les enjeux de cybersécurité et de souveraineté numérique au European Cyber Week, à Rennes. La souveraineté numérique est en effet devenue un enjeu opérationnel accru pour les armées. Elle est l’apanage du Commissariat au numérique de défense, qui veille à la maîtrise des données et des technologies critiques afin de préserver la liberté d’action militaire. Un défi de taille, alors que des dépendances technologiques persistent.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/face-aux-menaces-hybrides-armees-au-defi-souverainete-numerique">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/ED21%20pas%20si%20simple-%20Souverainet%C3%A9%20num%C3%A9rique.jpg?itok=dD1V0zui" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/9f62b9d742537296bdcd862727678a60be0205be87aebd0188e62c331d58d7a8.jpg" type="image/jpeg" length="48008" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/9f62b9d742537296bdcd862727678a60be0205be87aebd0188e62c331d58d7a8.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/9f62b9d742537296bdcd862727678a60be0205be87aebd0188e62c331d58d7a8.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/9f62b9d742537296bdcd862727678a60be0205be87aebd0188e62c331d58d7a8.jpg" alt="Face aux menaces hybrides, les armées au défi de la souveraineté numérique" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Du 16 au 19 novembre, des experts civils et militaires ont abordé les enjeux de cybersécurité et de souveraineté numérique au European Cyber Week, à Rennes. La souveraineté numérique est en effet devenue un enjeu opérationnel accru pour les armées. Elle est l’apanage du Commissariat au numérique de défense, qui veille à la maîtrise des données et des technologies critiques afin de préserver la liberté d’action militaire. Un défi de taille, alors que des dépendances technologiques persistent.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/face-aux-menaces-hybrides-armees-au-defi-souverainete-numerique"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Alice Rufo : « Il faut renforcer notre résilience et compter sur tout ce qui fait la force de notre pays »</title>
       <link>https://www.defense.gouv.fr/actualites/alice-rufo-il-faut-renforcer-notre-resilience-compter-ce-qui-fait-force-notre-pays</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/alice-rufo-il-faut-renforcer-notre-resilience-compter-ce-qui-fait-force-notre-pays</guid>
       <pubDate>Thu, 19 Nov 2026 07:45:08 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Alice%20Rufo%20-%20En%20apart%C3%A9%20ED21.jpg?itok=b0IY_VnQ" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Dans un contexte géopolitique instable, en proie à des menaces protéiformes, la France s’adapte à ce qui s’apparente aujourd’hui à une bascule du monde. La ministre déléguée Alice Rufo analyse pour le magazine Esprit défense les leçons fondamentales tirées des récents conflits, l’évolution de l’industrie de défense, tout en rappelant le caractère essentiel des forces morales, de la transmission de la mémoire et de la valorisation du monde combattant pour penser notre présent et notre futur.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/alice-rufo-il-faut-renforcer-notre-resilience-compter-ce-qui-fait-force-notre-pays">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Alice%20Rufo%20-%20En%20apart%C3%A9%20ED21.jpg?itok=b0IY_VnQ" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/8a9740646c7b9a0a6fefb8752d377a3435c6b4a50addbbd6b2af1b780032b18c.jpg" type="image/jpeg" length="40153" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/8a9740646c7b9a0a6fefb8752d377a3435c6b4a50addbbd6b2af1b780032b18c.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/8a9740646c7b9a0a6fefb8752d377a3435c6b4a50addbbd6b2af1b780032b18c.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/8a9740646c7b9a0a6fefb8752d377a3435c6b4a50addbbd6b2af1b780032b18c.jpg" alt="Alice Rufo : « Il faut renforcer notre résilience et compter sur tout ce qui fait la force de notre pays »" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Dans un contexte géopolitique instable, en proie à des menaces protéiformes, la France s’adapte à ce qui s’apparente aujourd’hui à une bascule du monde. La ministre déléguée Alice Rufo analyse pour le magazine Esprit défense les leçons fondamentales tirées des récents conflits, l’évolution de l’industrie de défense, tout en rappelant le caractère essentiel des forces morales, de la transmission de la mémoire et de la valorisation du monde combattant pour penser notre présent et notre futur.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/alice-rufo-il-faut-renforcer-notre-resilience-compter-ce-qui-fait-force-notre-pays"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>Catherine Vautrin inaugure l’usine de Tekever de Cahors, symbole de la souveraineté industrielle européenne</title>
       <link>https://www.defense.gouv.fr/actualites/catherine-vautrin-inaugure-lusine-tekever-cahors-symbole-souverainete-industrielle-europeenne</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/catherine-vautrin-inaugure-lusine-tekever-cahors-symbole-souverainete-industrielle-europeenne</guid>
       <pubDate>Wed, 18 Nov 2026 16:00:00 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Tekever3.jpg?itok=JRV0_W67" alt="" style="max-width:100%;height:auto;" /></p>
-<p>En inaugurant vendredi 13 novembre la nouvelle usine de production de drones de renseignement de Tekever à Fontanes, près de Cahors, Catherine Vautrin, ministre des Armées et des Anciens combattants, a salué une nouvelle étape de la coopération industrielle européenne et de la montée en puissance industrielle de la filière militaire des drones en France. Un investissement stratégique au service de l’autonomie et de la souveraineté européennes, pour répondre aux besoins des armées françaises.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/catherine-vautrin-inaugure-lusine-tekever-cahors-symbole-souverainete-industrielle-europeenne">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Tekever3.jpg?itok=JRV0_W67" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/36f3a1cfa6e8d5544363235896473c782befd6ac5be4f1ee9e4563126d9d4c0f.jpg" type="image/jpeg" length="48194" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/36f3a1cfa6e8d5544363235896473c782befd6ac5be4f1ee9e4563126d9d4c0f.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/36f3a1cfa6e8d5544363235896473c782befd6ac5be4f1ee9e4563126d9d4c0f.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/36f3a1cfa6e8d5544363235896473c782befd6ac5be4f1ee9e4563126d9d4c0f.jpg" alt="Catherine Vautrin inaugure l’usine de Tekever de Cahors, symbole de la souveraineté industrielle européenne" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;En inaugurant vendredi 13 novembre la nouvelle usine de production de drones de renseignement de Tekever à Fontanes, près de Cahors, Catherine Vautrin, ministre des Armées et des Anciens combattants, a salué une nouvelle étape de la coopération industrielle européenne et de la montée en puissance industrielle de la filière militaire des drones en France. Un investissement stratégique au service de l’autonomie et de la souveraineté européennes, pour répondre aux besoins des armées françaises.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/catherine-vautrin-inaugure-lusine-tekever-cahors-symbole-souverainete-industrielle-europeenne"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
     <item>
       <title>110 ans des batailles de la Somme et de Verdun : Le basculement de l’année 1916</title>
       <link>https://www.defense.gouv.fr/actualites/110-ans-batailles-somme-verdun-basculement-lannee-1916</link>
       <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/110-ans-batailles-somme-verdun-basculement-lannee-1916</guid>
       <pubDate>Wed, 18 Nov 2026 09:10:12 +0000</pubDate>
-
-      <description><![CDATA[
-<p><img src="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Photo%201%20Verdun%20110%20ans.jpg?itok=MupT4yCT" alt="" style="max-width:100%;height:auto;" /></p>
-<p>Il y 110 ans, le 18 novembre, la bataille de la Somme prenait fin. Avec des centaines de milliers de morts en quelques mois, cette bataille et celle de Verdun, événements clés de l’année 1916, propulsent définitivement le monde dans l’ère des batailles industrielles et de la guerre totale. Retour dans le passé.</p>
-<p><a href="https://www.defense.gouv.fr/actualites/110-ans-batailles-somme-verdun-basculement-lannee-1916">Lire l'article complet sur defense.gouv.fr</a></p>
-      ]]></description>
-
-      <enclosure url="https://www.defense.gouv.fr/sites/default/files/styles/16_9_md/public/ministere-armees/Photo%201%20Verdun%20110%20ans.jpg?itok=MupT4yCT" type="image/jpeg" />
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/f4b48b208f8313a5f0144c3d1c5bcfbd2fc980432be136987ba58fa887c713e1.jpg" type="image/jpeg" length="78344" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/f4b48b208f8313a5f0144c3d1c5bcfbd2fc980432be136987ba58fa887c713e1.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/f4b48b208f8313a5f0144c3d1c5bcfbd2fc980432be136987ba58fa887c713e1.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/f4b48b208f8313a5f0144c3d1c5bcfbd2fc980432be136987ba58fa887c713e1.jpg" alt="110 ans des batailles de la Somme et de Verdun : Le basculement de l’année 1916" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Il y 110 ans, le 18 novembre, la bataille de la Somme prenait fin. Avec des centaines de milliers de morts en quelques mois, cette bataille et celle de Verdun, événements clés de l’année 1916, propulsent définitivement le monde dans l’ère des batailles industrielles et de la guerre totale. Retour dans le passé.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/110-ans-batailles-somme-verdun-basculement-lannee-1916"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-
-
   </channel>
-
 </rss>
