@@ -6,8 +6,18 @@
     <description>Actualités du Ministère des Armées et des Anciens combattants</description>
     <language>fr-fr</language>
     <ttl>60</ttl>
-    <lastBuildDate>Wed, 23 Dec 2026 10:08:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:57:39 +0000</lastBuildDate>
     <atom:link href="https://rvbcocardes.github.io/defensefr-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rétrospective 2026 : les temps forts du ministère</title>
+      <link>https://www.defense.gouv.fr/actualites/retrospective-2026-temps-forts-du-ministere</link>
+      <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/retrospective-2026-temps-forts-du-ministere</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:00 +0000</pubDate>
+      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/d01652440c1381da9db9215dc8572191f1c2809e0ff28ff28236f9a313824296.jpg" type="image/jpeg" length="75221" />
+      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/d01652440c1381da9db9215dc8572191f1c2809e0ff28ff28236f9a313824296.jpg" />
+      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/d01652440c1381da9db9215dc8572191f1c2809e0ff28ff28236f9a313824296.jpg" type="image/jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/d01652440c1381da9db9215dc8572191f1c2809e0ff28ff28236f9a313824296.jpg" alt="Rétrospective 2026 : les temps forts du ministère" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;De la création du service national à la dissuasion nucléaire avancée, des grands exercices militaires aux coopérations internationales, 2026 a été une année riche en actualités pour le ministère des Armées et des Anciens combattants. Retour sur douze mois marqués par des décisions stratégiques et des engagements opérationnels au service de la défense française.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/retrospective-2026-temps-forts-du-ministere"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>[Defcast] Geek de jour, gamer toujours : la double vie d'un joueur de l'équipe Arkhè</title>
       <link>https://www.defense.gouv.fr/actualites/defcast-geek-jour-gamer-toujours-double-vie-dun-joueur-lequipe-arkhe</link>
@@ -247,16 +257,6 @@
       <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/16967cc2e2787f27395437b8e1ff41a1831f0346fcfae6153671e6be025d0db3.jpg" />
       <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/16967cc2e2787f27395437b8e1ff41a1831f0346fcfae6153671e6be025d0db3.jpg" type="image/jpeg" medium="image" />
       <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/16967cc2e2787f27395437b8e1ff41a1831f0346fcfae6153671e6be025d0db3.jpg" alt="Salon des maires : les armées, partenaires essentiels des territoires" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;À l’occasion du Salon des maires, le 25 novembre à Paris, Catherine Vautrin, ministre des Armées et des Anciens combattants, a rappelé les liens étroits entre les armées, les élus et les acteurs économiques. De la gestion des crises à l’emploi, en passant par l’industrie et la jeunesse, la présence des forces dans les territoires contribue directement à leur vitalité.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/salon-maires-armees-partenaires-essentiels-territoires"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[Defcast] Commander la plus grande base aérienne de France</title>
-      <link>https://www.defense.gouv.fr/actualites/defcast-commander-plus-grande-base-aerienne-france</link>
-      <guid isPermaLink="true">https://www.defense.gouv.fr/actualites/defcast-commander-plus-grande-base-aerienne-france</guid>
-      <pubDate>Wed, 25 Nov 2026 09:06:48 +0000</pubDate>
-      <enclosure url="https://rvbcocardes.github.io/defensefr-rss/images/78dfa7db8124e17aa784205e4309458885b1d95eca35103bd778b1578326d9ea.jpg" type="image/jpeg" length="37310" />
-      <media:thumbnail url="https://rvbcocardes.github.io/defensefr-rss/images/78dfa7db8124e17aa784205e4309458885b1d95eca35103bd778b1578326d9ea.jpg" />
-      <media:content url="https://rvbcocardes.github.io/defensefr-rss/images/78dfa7db8124e17aa784205e4309458885b1d95eca35103bd778b1578326d9ea.jpg" type="image/jpeg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://rvbcocardes.github.io/defensefr-rss/images/78dfa7db8124e17aa784205e4309458885b1d95eca35103bd778b1578326d9ea.jpg" alt="[Defcast] Commander la plus grande base aérienne de France" style="max-width:100%;height:auto;" /&gt;&lt;/p&gt;&lt;p class="rss-summary"&gt;Pour ce nouveau podcast, nous vous donnons rendez-vous dans les Bouches-du-Rhône, sur la base aérienne 125 d&amp;#x27;Istres, la plus grande base de France, afin d’échanger avec celui qui la commande depuis cet été, le général de brigade aérienne Yann Malard. Ensemble nous allons parler des multiples missions de cette emprise militaire considérée comme hors normes et revenir sur sa carrière de pilote de chasse qui l’a amené à voler sur Mirage 2000D, Rafale mais également A-10 américain.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.defense.gouv.fr/actualites/defcast-commander-plus-grande-base-aerienne-france"&gt;Lire l'article complet sur defense.gouv.fr&lt;/a&gt;&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
